@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-image: url('/background-mago.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Isso impede o fundo de rolar com o conteúdo */
+  background-repeat: no-repeat;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20vh 79vh;
+}
+
+/* O pergaminho em si */
+.pergaminho {
+  display: flex;
+  flex-direction: column;
+  /* background-color: #f3e9d2;
+  border: 2px solid #c6b89e;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5); */
+  padding: 1px;
+  max-width: 500px;
+  text-align: center;
+  color: #3b1a00; /* Cor de texto escura */
+}
+
+.pergaminho h1 {
+  font-family: 'Papyrus';
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.pergaminho p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+/* A palavra que é sorteada */
+.palavra-destacada {
+  font-weight: bold;
+  color: #ff0800; /* Um vermelho pra destacar */
+  background-color: #e2e2e2;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* O botão de ação */
+.pergaminho button {
+  background-color: #5a3a22;
+  color: #f3e9d2;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.pergaminho button:hover {
+  background-color: #7c5740;
+  transform: scale(1.05);
+}

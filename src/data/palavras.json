@@ -1,0 +1,32 @@
+{
+    "pergaminho": [
+        "Back & Front",
+        "Front"
+    ],
+    "magia": [
+        "FullPage",
+        "LandPage"
+    ],
+    "atributos": [
+        "Anime",
+        "Artistas",
+        "Desenho",
+        "Filme",
+        "Governo",
+        "Infantil",
+        "Jogo",
+        "Mangá",
+        "Musica",
+        "Novel",
+        "Série",
+        "Veiculos"
+    ],
+    "poder": [
+        "Responsivo",
+        "Ñ Responsivo"
+    ],
+    "linguagem": [
+        "2 Linguas",
+        "3 Linguas"
+    ]
+}
