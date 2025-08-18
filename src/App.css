@@ -19,16 +19,19 @@ body {
 
 .container {
   display: flex;
-  align-items: center;
+  flex-direction: column;
   justify-content: center;
+  align-items: center;
   min-height: 100vh;
-  padding: 20vh 79vh;
+  padding: 30vh 85vh;
 }
 
 /* O pergaminho em si */
 .pergaminho {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  justify-content: center;
   /* background-color: #f3e9d2;
   border: 2px solid #c6b89e;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.5); */
